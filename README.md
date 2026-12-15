@@ -1,4 +1,4 @@
-# Bad Apple!! hidden in its own song
+# Bad Apple hidden in its own song
 
 This is the original **Bad Apple!!** song with the shadow-art animation drawn into its
 **spectrogram**. Play the file and you hear the song. Look at the sound in a spectrogram
