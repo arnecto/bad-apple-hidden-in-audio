@@ -1,0 +1,37 @@
+{
+ "segment_s": [
+  0.0,
+  219.08
+ ],
+ "page_s": 0.1,
+ "pictures_per_s": 10.0,
+ "grid": [
+  48,
+  36
+ ],
+ "band_hz": [
+  23000.0,
+  46500.0
+ ],
+ "music_kept_below_hz": "all (untouched)",
+ "picture_vs_music_db": -35.0,
+ "level_measure": "plain RMS",
+ "iou_ink_mean": 0.9252422056877411,
+ "iou_ink_median": 0.9387166546503244,
+ "iou_ink_p10": 0.8566037735849057,
+ "iou_paper_mean": 0.8704901591056611,
+ "cell_accuracy_mean": 0.9689773752626846,
+ "iou_ink_whole_song": 0.9460474188462626,
+ "iou_paper_whole_song": 0.9319694830880909,
+ "threshold": "cell is ink if its mean level is above 20 dB under the picture level (darker than mid-gray in the video)",
+ "pages": 2191,
+ "baseline_untouched_song": {
+  "iou_ink_mean": 0.010041077133728891,
+  "iou_paper_mean": 0.45597599396521127,
+  "cell_accuracy_mean": 0.45597599396521127,
+  "iou_ink_whole_song": 0.0
+ },
+ "change_audible_band_vs_original_db": -49.75831099480527,
+ "measured_on": "decoded AAC from the delivered file",
+ "ink_db": -62.34152562855672
+}

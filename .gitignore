@@ -1,0 +1,12 @@
+# media is not kept in the repository (see Releases)
+*.mp4
+*.m4a
+*.wav
+*.flac
+*.gray
+out/
+input/
+_tmp/
+__pycache__/
+*.pyc
+.venv/
